@@ -1,7 +1,5 @@
 # Basics
 
-### First of all you need to know basics:
-
 - Conditions - Are defining when the event can trigger
 - Behaviours - Are defining what actions will events do
 - Context - Contains info about the event (player, cause and others), some behaviours can change it
