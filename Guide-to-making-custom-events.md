@@ -1,19 +1,19 @@
 # Basics
 
-- Conditions - Are defining when the event can trigger
-- Behaviours - Are defining what actions will events do
-- Context - Contains info about the event (player, cause and others), some behaviours can change it
+- Conditions - Are defining when the event can trigger.
+- Behaviours - Are defining what actions will events do.
+- Context - Contains info about the event (player, cause and others), some behaviours can change it.
 
-Events can have multiple conditions/behaviours
+Events can have multiple conditions/behaviours.
 
 ### Event structure
 - `name` - Event's name
 - `description` - Event's description
 - `behaviours` - Event's behaviours
-- `run_conditions` - Conditions that tell when it'll start the event
-- `queue_conditions` - Conditions that tell when it'll add the event to queue
+- `run_conditions` - Conditions that tell when it'll start the event.
+- `queue_conditions` - Conditions that tell when it'll add the event to queue.
 
-Events are always added to the queue before running
+Events are always added to the queue before running.
 
 ### Blank event
 ```jsonc
@@ -30,7 +30,7 @@ Events are always added to the queue before running
 
 The event below will be added to queue at day and started once the night will come.
 
-On activation it will teleport player in it's context to ~ ~1000 ~
+On activation it will teleport player in it's context to (~ ~1000 ~).
 
 ```jsonc
 {
