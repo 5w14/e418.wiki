@@ -7,9 +7,9 @@
 Events can have multiple conditions/behaviours.
 
 ### Event structure
-- `name` - Event's name
-- `description` - Event's description
-- `behaviours` - Event's behaviours
+- `name` - Event's name.
+- `description` - Event's description.
+- `behaviours` - Event's behaviours.
 - `run_conditions` - Conditions that tell when it'll start the event.
 - `queue_conditions` - Conditions that tell when it'll add the event to queue.
 
