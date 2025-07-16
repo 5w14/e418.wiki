@@ -37,6 +37,7 @@ On activation it will teleport player in it's context to (~ ~1000 ~).
   "name": "Cool Event!!",
   "description": "Event that is really cool and fun",
   "behaviours": [
+    // teleporting the player to ~1000.
     {
       "type": "e418:teleport_player",
       "relative": true,
@@ -46,14 +47,17 @@ On activation it will teleport player in it's context to (~ ~1000 ~).
     }
   ],
   "run_conditions": [
+    // Starts only at night.
     {
       "type": "e418:is_night"
     }
   ],
   "queue_conditions": [
     {
+      // This condition inverts the output of it's internal conditions.
       "type": "e418:not",
       "conditions": [
+        // Starts only at night but it's inverted so at day.
         {
           "type": "e418:is_night"
         }
