@@ -3,7 +3,7 @@
 Here you can find info on making your very own custom events using datapacks.
 
 ## Guides
-- [Making custom events](#)
+- [Making custom events](https://github.com/5w14/e418/wiki/Guide-to-making-custom-events)
 
 ## Documentation
 - [Behaviours](#)
