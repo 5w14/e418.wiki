@@ -1,10 +1,10 @@
 # Basics
 
+## Event
+
 - Conditions - Are defining when the event can trigger.
 - Behaviours - Are defining what actions will events do.
 - Context - Contains info about the event (player, cause and others), some behaviours can change it.
-- Registry - Contains events and tags that will execute events
-- Intrusiveness - Certain chunks have (or will have) different intrusiveness levels. (higher intrusiveness = higher chaos)
 
 Events can have multiple conditions/behaviours.
 
@@ -27,6 +27,11 @@ Events are always added to the queue before running.
   "queue_conditions": []
 }
 ```
+
+### Queue system
+When the event is triggered, it checks it's `queue_conditions` and if they are `true` it adds event to queue.
+
+Event is in queue until `run_conditions` are `true` and after that `behaviours` are executed.
 
 ### Example event
 
@@ -69,9 +74,16 @@ On activation it will teleport player in it's context to (~ ~1000 ~).
 }
 ```
 
+## Registry
+
+Contains events and tags
+
+- Intrusiveness - Certain chunks have (or will have) different intrusiveness levels. (higher intrusiveness = higher chaos)
+- Tag - Tags mostly define when the event in the registry is going to be called
+
 ### Registry structure
 - `tags` - Tags that define when events could be triggered. (like intrusivness and registries)
-- `events` - Events to execute. (some registries execute one and some all)
+- `events` - Events to execute.
 
 ### Blank registry
 ```jsonc
@@ -83,6 +95,8 @@ On activation it will teleport player in it's context to (~ ~1000 ~).
 
 ### Example registry
 Registry below will trigger randomly on a certain player and on all intrusiveness levels.
+
+While this is not strictly a requirement, We encourage addon creators to put their events into intrusiviness categories to comply with our design principles.
 
 `random.player` only triggers one event at a time.
 
