@@ -78,7 +78,7 @@ The event below will be added to queue at day and started once the night comes.
 
 When executed, it will teleport player in it's context to (~ ~1000 ~).
 
-```json
+```jsonc
 // events/cool_event.json
 {
   "name": "Cool Event",
@@ -152,7 +152,7 @@ random engine.
 
 *TODO: actually make intrusiviness work lol*
 
-```json
+```jsonc
 // event_registries/custom_registry.json
 {
   "tags": [
