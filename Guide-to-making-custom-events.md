@@ -69,7 +69,7 @@ On activation it will teleport player in it's context to (~ ~1000 ~).
 }
 ```
 
-### Event structure
+### Registry structure
 - `tags` - Tags that define when events could be triggered. (like intrusivness and registries)
 - `events` - Events to execute. (some registries execute one and some all)
 
