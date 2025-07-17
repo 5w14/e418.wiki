@@ -3,7 +3,7 @@
 - Conditions - Are defining when the event can trigger.
 - Behaviours - Are defining what actions will events do.
 - Context - Contains info about the event (player, cause and others), some behaviours can change it.
-- Registry - Conatins events and tags that will execute events
+- Registry - Contains events and tags that will execute events
 - Intrusiveness - Certain chunks have (or will have) different intrusiveness levels. (higher intrusiveness = higher chaos)
 
 Events can have multiple conditions/behaviours.
