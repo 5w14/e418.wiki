@@ -67,7 +67,7 @@ the same object. You can see an example below in the full event definition.
 ### Queue system
 
 Once an event is triggered, the mod checks whether all of the
-`queue_conditions` are true. If so, the mod gets added to the queue.
+`queue_conditions` are true. If so, the event gets added to the queue.
 
 Whenever the event is in queue, on every game tick, the `run_conditions` are
 checked, and if all of them are true, the event is run.
