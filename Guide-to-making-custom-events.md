@@ -102,10 +102,9 @@ When executed, it will teleport player in it's context to (~ ~1000 ~).
   "queue_conditions": [
     {
       // This condition inverts the output of it's internal conditions.
-      // Event can be added to queue only at day
+      // Now event can be added to queue only at day
       "type": "e418:not",
       "conditions": [
-        // Added to queue only at night
         {
           "type": "e418:is_night"
         }
