@@ -1,3 +1,7 @@
+> :warning: This page is outdated, we will make updates to these once we finish the core parts & fix bugs.
+> 
+> :blue_book: For now, you can click these to see the implementations (and expected arguments) of [behaviours](https://github.com/5w14/e418/tree/development/common/src/main/java/ru/maxthetomas/e418/behaviour/impl), [context mutators](https://github.com/5w14/e418/tree/development/common/src/main/java/ru/maxthetomas/e418/behaviour/contextmutators/impl) and [conditions](https://github.com/5w14/e418/tree/development/common/src/main/java/ru/maxthetomas/e418/condition/impl).
+
 ## `e418:broadcast_message`
 
 - `message`: Component - The message to broadcast
